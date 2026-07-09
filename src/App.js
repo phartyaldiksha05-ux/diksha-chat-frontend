@@ -32,7 +32,7 @@ function renderTextWithLinks(text) {
 }
 
 // ✅ Railway backend URL
-const BACKEND_URL = 'https://motivated-forgiveness-production-1681.up.railway.app';
+const BACKEND_URL = 'https://phartyaldiksha-college-multilingual-chatbot.hf.space';
 
 const LANGUAGES = [
   { code: 'en', label: '',         native: 'English' },
