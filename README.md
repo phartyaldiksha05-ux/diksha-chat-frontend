@@ -90,14 +90,15 @@ React Frontend
   │
   ▼
 User
-The frontend is responsible for:
 
+The frontend is responsible for:
 User interaction
 Displaying chat messages
 Managing the chatbot interface
 Handling user input
 Sending requests to the backend
 Displaying chatbot responses
+
 diksha-chat-frontend/
 │
 ├── public/
@@ -163,27 +164,34 @@ process.env.REACT_APP_API_URL
 
 The backend implementation and deployment configuration are maintained in a separate repository.
 
-🤝** Team Project**
+## 🤝 Team Project
 
 Diksha was developed as a collaborative academic project.
 
-The project was built by a team, with contributions across different areas of development, research, and implementation.
+The project was built by a team, and I took a leading role in the overall development and implementation.
 
-My Role
+### My Role
 
-I took a leading role in the project and contributed to the planning, development, and implementation of the chatbot.
+I contributed to both the frontend and the complete backend development of the chatbot, along with leading and coordinating the project implementation.
 
-My involvement included working on:
+My contributions included:
 
-Project planning and coordination
-Chatbot design and development
-Frontend development
-AI/chatbot integration
-Knowledge base preparation and organization
-Testing and improving chatbot responses
-Deployment and integration support
+- Leading the overall project development and implementation
+- Frontend development and user interface integration
+- Complete backend development
+- Designing and implementing the chatbot API
+- AI and LLM integration
+- Knowledge base preparation and management
+- Implementing the retrieval pipeline
+- Working with embeddings and vector search
+- Integrating chatbot response generation
+- API integration between frontend and backend
+- Testing chatbot responses and identifying failures
+- Improving response quality and retrieval
+- Deployment and integration support
+- Coordinating the project development process
 
-This project was developed collaboratively, and the work represents contributions from multiple team members.
+> This was a collaborative team project. While multiple team members contributed to the project, my role included leading the implementation and working across both the frontend and the complete backend of the system.
 
 👥 Team
 Diksha Phartyal
