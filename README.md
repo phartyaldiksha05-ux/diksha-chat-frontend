@@ -127,8 +127,8 @@ node -v
 npm -v
 Installation
 
-Clone the repository:
-
+**Clone the repository:
+**
 git clone https://github.com/phartyaldiksha05-ux/diksha-chat-frontend.git
 
 Navigate to the project directory:
@@ -163,7 +163,7 @@ process.env.REACT_APP_API_URL
 
 The backend implementation and deployment configuration are maintained in a separate repository.
 
-🤝 Team Project
+🤝** Team Project**
 
 Diksha was developed as a collaborative academic project.
 
@@ -196,7 +196,7 @@ The chatbot was developed for the institute to provide students with easier acce
 
 The project is designed around real student use cases, where users can interact with the chatbot to find relevant information through natural language queries.
 
-🔄 Current Development and Improvement
+🔄 **Current Development and Improvement**
 
 The project is continuously being evaluated and improved.
 
@@ -210,7 +210,7 @@ Improving multilingual interaction
 Improving the user experience
 Refactoring and modularizing the frontend code
 Improving documentation and project transparency
-🧠 Lessons and Development Process
+🧠 **Lessons and Development Process**
 
 Building the chatbot highlighted the importance of:
 
@@ -222,7 +222,7 @@ Continuously improving the system based on actual usage
 
 The project is being further documented to make the development process, technical decisions, challenges, and improvements more transparent.
 
-🗺️ Future Improvements
+🗺️ **Future Improvements**
 
 Planned improvements include:
 
@@ -236,7 +236,7 @@ Improved response evaluation
 Modular frontend architecture
 Better error handling
 Improved accessibility and user experience
-📌 Development Philosophy
+📌 **Development Philosophy**
 
 This project is not treated as a finished academic submission.
 
@@ -250,7 +250,7 @@ Continuous testing and iteration
 
 Future development will focus on understanding the problem and requirements before introducing new features.
 
-🔐 Security
+🔐 **Security**
 
 Sensitive credentials and API keys should not be committed to the repository.
 
@@ -260,14 +260,14 @@ Environment variables should be stored locally using files such as:
 
 The .env file should remain excluded from version control through .gitignore.
 
-📚 Related Repository
+📚 **Related Repository**
 Backend Repository
 
 🔗 https://github.com/phartyaldiksha05-ux/college-chatbot-backend
 
 The backend repository contains the chatbot API and AI-related processing logic.
 
-📬 Contact
+📬 **Contact**
 
 Diksha Phartyal
 
@@ -277,52 +277,11 @@ https://github.com/phartyaldiksha05-ux
 LinkedIn:
 https://www.linkedin.com/in/diksha-phartyal-818357354/
 
-⭐ Project Status
+⭐** Project Status**
 
 🟢 Active Development
 
 The chatbot is being continuously improved based on development learnings and real-world usage.
 
 
-### ⚠️ Important before you paste this
 
-Ek baar **“My Role” section** carefully check kar lena. Maine tumhare known contribution ke basis par likha hai, but jo kaam tumne personally nahi kiya ho, usse remove kar dena.
-
-Aur README paste karne ke baad **commit message** ye rakhna:
-
-```text
-docs: add professional project README
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
