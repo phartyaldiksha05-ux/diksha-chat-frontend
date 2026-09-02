@@ -66,8 +66,6 @@ Finding accurate information quickly can therefore become difficult.
 
 Students can interact with the chatbot using a simple chat interface.
 
----
-
 ### 🌐 Multilingual Support
 
 The frontend supports multiple languages:
@@ -78,8 +76,6 @@ The frontend supports multiple languages:
 - 🏔️ Kumauni
 
 Users can select their preferred language while interacting with the chatbot.
-
----
 
 ### ⚡ Quick Access Buttons
 
@@ -92,22 +88,7 @@ The interface provides quick-access buttons for commonly requested information, 
 - Contact Information
 - New Admissions
 
----
-
-### 🎓 College Information Interface
-
-The chatbot is designed to help students access information related to:
-
-- Academic programs
-- Admissions
-- Hostel facilities
-- Placements
-- Contact information
-- College-related FAQs
-
----
-
-### 🏫 Interactive Course Information
+### 🎓 Interactive Course Information
 
 The frontend includes interactive course information with expandable sections for:
 
@@ -115,8 +96,6 @@ The frontend includes interactive course information with expandable sections fo
 - Postgraduate programs
 - Course intake information
 - Course duration
-
----
 
 ### 🛏️ Interactive Hostel Information
 
@@ -127,21 +106,15 @@ The frontend provides hostel-related information, including:
 - Hostel capacity
 - First-year hostel information
 
----
-
 ### 🔊 Text-to-Speech Support
 
 The frontend supports voice output functionality through integration with the backend Text-to-Speech API.
 
 Users can listen to chatbot responses where voice functionality is available.
 
----
-
 ### 🔗 Automatic Link Detection
 
 URLs included in chatbot responses are automatically detected and displayed as clickable links.
-
----
 
 ### 📱 Responsive User Interface
 
@@ -163,7 +136,7 @@ The project follows a separate frontend and backend architecture.
                     │   React Frontend  │
                     │                   │
                     │  • Chat Interface │
-                    │  • Language चयन  │
+                    │  • Language       │
                     │  • Quick Actions  │
                     │  • Voice Controls │
                     └─────────┬─────────┘
